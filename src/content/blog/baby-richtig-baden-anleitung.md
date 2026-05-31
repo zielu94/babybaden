@@ -10,6 +10,13 @@ image: "/images/blog/baby-baden-anleitung.jpg"
 imageAlt: "Mutter badet ihr Baby sanft in einer Babywanne"
 featured: true
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 ---
 
 Du hältst dein kleines Wunder in den Armen und fragst dich: **Wie bade ich mein Baby richtig?** Keine Sorge – so geht es fast allen frischgebackenen Eltern. Das erste Bad ist ein aufregender Moment, aber mit der richtigen Vorbereitung wird es ein wunderschönes Erlebnis für euch beide. In dieser umfassenden Anleitung erfährst du alles, was du wissen musst – von der perfekten Ausstattung über die richtige Wassertemperatur bis hin zu Sicherheitstipps und Pflegeroutinen für jedes Alter.

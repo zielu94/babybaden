@@ -10,6 +10,13 @@ image: "/images/blog/baby-badezusatz.jpg"
 imageAlt: "Gelbe Badeente schwimmt in Schaumbad"
 featured: false
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 ---
 
 Badezusätze fürs Baby – die Regale in der Drogerie sind voll davon. Schaumbad, Badeöl, Kamillen-Badezusatz, Lavendel-Bad, Mandelöl-Pflege... Aber braucht dein Baby das wirklich? Und wenn ja, **ab wann und welcher Badezusatz ist der richtige?** Hier bekommst du ehrliche Antworten ohne Marketing-Blabla – dafür mit fundiertem Wissen von Kinderärzten und Hebammen.

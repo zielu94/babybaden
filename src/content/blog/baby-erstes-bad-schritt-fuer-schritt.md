@@ -10,6 +10,13 @@ image: "/images/blog/baby-erstes-bad.jpg"
 imageAlt: "Baby genießt sein Bad mit Seifenblasen"
 featured: false
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 ---
 
 Dein Baby soll zum ersten Mal gebadet werden und du bist nervös? Das ist völlig normal. Fast alle Eltern sind beim ersten Bad aufgeregt – schließlich ist dieses kleine Wesen so zerbrechlich und kostbar. Aber ich verspreche dir: **Du schaffst das.** Und mit dieser einfachen Anleitung wird es leichter, als du denkst.

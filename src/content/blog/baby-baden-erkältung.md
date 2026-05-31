@@ -10,6 +10,13 @@ image: "/images/blog/baby-baden-erkaeltung.jpg"
 imageAlt: "Baby wird bei Erkältung vorsichtig gebadet"
 featured: false
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 affiliateDisclosure: false
 ---
 

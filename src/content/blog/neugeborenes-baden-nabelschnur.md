@@ -10,6 +10,13 @@ image: "/images/blog/neugeborenes-baden.jpg"
 imageAlt: "Neugeborenes Baby wird sanft gebadet"
 featured: false
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 affiliateDisclosure: false
 ---
 

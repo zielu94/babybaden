@@ -10,6 +10,13 @@ image: "/images/blog/ab-wann-baby-baden.jpg"
 imageAlt: "Baby liegt entspannt auf einem weichen rosa Handtuch"
 featured: false
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 ---
 
 Du hast dein Baby gerade frisch auf der Welt – und fragst dich: **Wann darf ich es eigentlich das erste Mal baden?** Keine Sorge, diese Frage stellen sich fast alle frischgebackenen Eltern. Und die gute Nachricht: Es gibt klare Empfehlungen von Hebammen und Kinderärzten, an denen du dich orientieren kannst.

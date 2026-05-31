@@ -10,6 +10,13 @@ image: "/images/blog/baby-schwimmen.jpg"
 imageAlt: "Baby beim Babyschwimmen im Hallenbad mit Elternteil"
 featured: false
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 affiliateDisclosure: false
 ---
 

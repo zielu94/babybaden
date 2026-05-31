@@ -10,6 +10,13 @@ image: "/images/blog/wie-oft-baby-baden.jpg"
 imageAlt: "Zufriedenes Baby in der Babywanne"
 featured: false
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 ---
 
 Hand aufs Herz: Viele Eltern denken, sie müssen ihr Baby täglich baden. Und dann kommt das schlechte Gewissen, wenn es mal nur zweimal die Woche klappt. Aber weißt du was? **Du machst alles richtig.** Denn weniger ist beim Baby-Baden tatsächlich mehr.
