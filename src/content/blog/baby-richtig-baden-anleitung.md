@@ -54,6 +54,8 @@ Hier ist alles, was du brauchst – übersichtlich aufgelistet:
 
 > **🛁 Alles auf einen Blick:** Unsere [Babywannen im Vergleich](/produkte/babywannen/) helfen dir, die perfekte Wanne für eure Bedürfnisse zu finden – ob klassisch, faltbar oder mit Gestell.
 
+> **Keine Babywanne zur Hand?** Du kannst dein Baby auch sicher im Waschbecken oder in der großen Badewanne baden. Wie das geht, zeigt unser Ratgeber [Baby baden ohne Babybadewanne](/ratgeber/baby-baden-ohne-babybadewanne/).
+
 <div style="margin: 1.5rem 0; padding: 1rem 1.25rem; background: linear-gradient(135deg, #fef9f5 0%, #fff5f0 100%); border: 1px solid rgba(194,154,133,0.2); border-radius: 12px;">
 <p style="margin: 0 0 0.5rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #8b6f5e;">🛒 Passender Produkt-Tipp</p>
 <p style="margin: 0 0 0.25rem; font-size: 1.05rem; font-weight: 700; color: #3d2c22;">Stokke Flexi Bath</p>
