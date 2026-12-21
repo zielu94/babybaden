@@ -10,6 +10,13 @@ image: "/images/blog/baby-wassermuffel.jpg"
 imageAlt: "Mutter badet ihr Baby behutsam"
 featured: false
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 ---
 
 Dein Baby schreit, sobald es ins Wasser kommt? Es strampelt, weint und will einfach nur raus? Erstmal tief durchatmen – **du bist nicht allein**. Studien zeigen, dass bis zu 30 % aller Babys in den ersten Lebensmonaten das Baden ablehnen. Und weißt du was? Das ist völlig normal und **kein Grund zur Sorge**.

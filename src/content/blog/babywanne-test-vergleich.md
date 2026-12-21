@@ -202,6 +202,8 @@ Eine Frage, die viele Eltern beschäftigt: **Wann ist mein Baby groß genug für
 
 > **Wichtig:** Der Wechsel zur großen Badewanne bedeutet nicht, dass du keine Aufsicht mehr brauchst. Die Deutsche Lebens-Rettungs-Gesellschaft (DLRG) warnt, dass Kleinkinder schon in wenigen Zentimetern Wasser ertrinken können. **Bleibe immer in Armreichweite.** Weitere Sicherheitstipps findest du in unserem Ratgeber [Baby richtig baden – Anleitung](/ratgeber/baby-richtig-baden-anleitung/).
 
+> **Noch keine Wanne gekauft?** Falls du dein Baby übergangsweise ohne Babywanne baden möchtest, findest du sichere Alternativen im Ratgeber [Baby baden ohne Babybadewanne](/ratgeber/baby-baden-ohne-babybadewanne/) – Waschbecken, große Wanne mit Einsatz und mehr.
+
 ### Tipps für die große Badewanne
 
 - Fülle nur so viel Wasser ein, dass es deinem Baby etwa bis zum Bauchnabel reicht

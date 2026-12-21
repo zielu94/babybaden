@@ -10,6 +10,13 @@ image: "/images/blog/baby-baden-temperatur.jpg"
 imageAlt: "Glückliches Baby planscht im warmen Badewasser"
 featured: false
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 ---
 
 Die Wassertemperatur beim Baby baden – kaum ein Thema verunsichert frischgebackene Eltern so sehr. Und weißt du was? Das ist völlig verständlich. Denn **Babys können ihre Körpertemperatur noch nicht so gut regulieren** wie wir Erwachsenen. Schon wenige Grad Unterschied können darüber entscheiden, ob dein Baby das Bad genießt oder in Tränen ausbricht.

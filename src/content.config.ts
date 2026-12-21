@@ -16,6 +16,15 @@ const blog = defineCollection({
     featured: z.boolean().default(false),
     draft: z.boolean().default(false),
     affiliateDisclosure: z.boolean().default(false),
+    // Vertrauenssignale (E-E-A-T)
+    sources: z.array(z.object({
+      title: z.string(),
+      url: z.string().url(),
+      publisher: z.string().optional(),
+    })).optional(),
+    medicalReviewer: z.string().optional(),
+    reviewerTitle: z.string().optional(),
+    reviewDate: z.coerce.date().optional(),
   }),
 });
 

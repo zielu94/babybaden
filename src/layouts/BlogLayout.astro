@@ -3,7 +3,14 @@ import BaseLayout from './BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import TableOfContents from '../components/TableOfContents.astro';
 import AuthorBox from '../components/AuthorBox.astro';
+import Sources from '../components/Sources.astro';
 
+
+interface Source {
+  title: string;
+  url: string;
+  publisher?: string;
+}
 
 interface Props {
   title: string;
@@ -16,6 +23,10 @@ interface Props {
   headings: { depth: number; slug: string; text: string }[];
   affiliateDisclosure?: boolean;
   readingTime?: number;
+  sources?: Source[];
+  medicalReviewer?: string;
+  reviewerTitle?: string;
+  reviewDate?: Date;
 }
 
 const {
@@ -29,6 +40,10 @@ const {
   headings,
   affiliateDisclosure,
   readingTime = 5,
+  sources,
+  medicalReviewer,
+  reviewerTitle,
+  reviewDate,
 } = Astro.props;
 
 const formattedPubDate = pubDate.toLocaleDateString('de-DE', {
@@ -37,6 +52,11 @@ const formattedPubDate = pubDate.toLocaleDateString('de-DE', {
   year: 'numeric',
 });
 const formattedUpdatedDate = updatedDate?.toLocaleDateString('de-DE', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+const formattedReviewDate = reviewDate?.toLocaleDateString('de-DE', {
   day: 'numeric',
   month: 'long',
   year: 'numeric',
@@ -71,6 +91,13 @@ const jsonLd = {
   wordCount: readingTime * 200,
   inLanguage: 'de',
 };
+
+if (medicalReviewer) {
+  (jsonLd as Record<string, unknown>).reviewedBy = {
+    '@type': 'Person',
+    name: `${reviewerTitle ? reviewerTitle + ' ' : ''}${medicalReviewer}`.trim(),
+  };
+}
 
 ---
 
@@ -132,6 +159,16 @@ const jsonLd = {
             )}
           </div>
 
+          {/* Medizinisch geprüft (nur wenn echte Fachperson hinterlegt ist) */}
+          {medicalReviewer && (
+            <div class="mt-3 inline-flex items-center gap-2 px-3 py-1.5 bg-green-50 border border-green-200/60 rounded-full text-sm text-green-800">
+              <svg class="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span>Medizinisch geprüft von <strong>{reviewerTitle ? `${reviewerTitle} ` : ''}{medicalReviewer}</strong>{formattedReviewDate ? ` · ${formattedReviewDate}` : ''}</span>
+            </div>
+          )}
+
           {/* Hero Image */}
           {image && (
             <div class="mt-8 rounded-2xl overflow-hidden shadow-lg">
@@ -189,6 +226,8 @@ const jsonLd = {
           ">
             <slot />
           </div>
+
+          <Sources sources={sources} />
 
           <AuthorBox />
 

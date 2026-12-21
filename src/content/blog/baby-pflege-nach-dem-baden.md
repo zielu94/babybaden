@@ -10,6 +10,13 @@ image: "/images/blog/baby-pflege-nach-baden.jpg"
 imageAlt: "Zarte Babyfüße werden liebevoll gehalten"
 featured: false
 draft: false
+sources:
+  - title: "Bundeszentrale für gesundheitliche Aufklärung (BZgA)"
+    url: "https://www.kindergesundheit-info.de/"
+    publisher: "kindergesundheit-info.de"
+  - title: "Berufsverband der Kinder- und Jugendärzte (BVKJ)"
+    url: "https://www.kinderaerzte-im-netz.de/"
+    publisher: "kinderaerzte-im-netz.de"
 ---
 
 Das Bad ist geschafft, dein Baby kommt aus dem Wasser – und jetzt? **Die Zeit nach dem Baden ist mindestens genauso wichtig wie das Bad selbst.** Richtiges Abtrocknen, die passende Hautpflege, eine liebevolle Massage und eine gemütliche Kuschelrunde machen den Badeabend zu einem wunderschönen Ritual für euch beide. Hier erfährst du Schritt für Schritt, wie die perfekte After-Bath-Routine aussieht – mit vielen Tipps von Hebammen und Kinderärzten.
