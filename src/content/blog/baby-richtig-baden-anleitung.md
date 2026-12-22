@@ -164,7 +164,7 @@ Wickle dein Baby sofort in das bereitliegende, **vorgewärmte Kapuzenhandtuch**.
 
 > **🛁 Weiche Handtücher und Waschlappen:** In unserer [Badezubehör-Übersicht](/produkte/badezubehoer/) findest du kuschelige Kapuzenhandtücher, weiche Waschlappen und alles, was ihr nach dem Bad braucht.
 
-Alles Weitere zur perfekten Pflege nach dem Baden – Eincremen, Babymassage und Kuschelroutine – findest du in unserem ausführlichen Artikel [Baby nach dem Baden: Eincremen, Massieren & Kuscheln](/ratgeber/baby-pflege-nach-dem-baden/).
+Alles Weitere zur perfekten Pflege nach dem Baden – Eincremen, Babymassage und Kuschelroutine – findest du in unserem ausführlichen Artikel [Baby nach dem Baden eincremen: Wann, womit und wie?](/ratgeber/baby-pflege-nach-dem-baden/).
 
 ## Wie lange und wie oft sollte ich mein Baby baden?
 
@@ -359,7 +359,7 @@ Die Zeit nach dem Baden ist mindestens genauso wichtig wie das Bad selbst. Richt
 5. **Frische Windel und Schlafanzug** anziehen
 6. **Kuscheln, Stillen, Einschlafen** – der perfekte Abschluss
 
-> **🧴 Ausführliche Pflege-Anleitung:** In unserem Artikel [Baby nach dem Baden: Eincremen, Massieren & Kuscheln](/ratgeber/baby-pflege-nach-dem-baden/) findest du eine detaillierte Anleitung mit Massage-Techniken, Produktempfehlungen und Tipps für die perfekte Pflegeroutine.
+> **🧴 Ausführliche Pflege-Anleitung:** In unserem Artikel [Baby nach dem Baden eincremen: Wann, womit und wie?](/ratgeber/baby-pflege-nach-dem-baden/) findest du eine detaillierte Anleitung mit Massage-Techniken, Produktempfehlungen und Tipps für die perfekte Pflegeroutine.
 
 ## Häufig gestellte Fragen zum Baby baden
 
