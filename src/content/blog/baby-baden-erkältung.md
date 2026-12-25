@@ -77,7 +77,7 @@ Benutze immer ein [Badethermometer](/produkte/badethermometer/), um die Temperat
 <span style="margin-left: 0.75rem; font-size: 0.8125rem;"><a href="/produkte/badethermometer/" style="color: #8b6f5e;">Alle Badethermometer vergleichen →</a></span>
 </div>
 
-> **Tipp:** Heize das Badezimmer vor dem Baden auf mindestens 22-24 °C auf. So vermeidest du, dass dein Baby beim Ausziehen oder Abtrocknen auskühlt und zu frösteln beginnt.
+> **Tipp:** Heize das Badezimmer vor dem Baden auf mindestens 22-24 °C auf. So vermeidest du, dass dein Baby beim Ausziehen oder Abtrocknen auskühlt und zu frösteln beginnt. Besonders praktisch ist dafür ein [Heizstrahler für den Wickeltisch](/produkte/heizstrahler/): Er wärmt sofort und gezielt, genau dann, wenn dein Baby aus dem Wasser kommt. In unserem [Heizstrahler-Vergleich](/produkte/heizstrahler/) findest du passende Modelle.
 
 ---
 
@@ -155,7 +155,7 @@ Wichtig: Verwende immer nur **1-2 Tropfen** in einem Trägeröl (z.B. Mandelöl)
 
 Damit das Bad bei Erkältung zum Wohlfühl-Erlebnis wird, hier ein paar bewährte Tipps:
 
-1. **Badezimmer vorheizen:** Mindestens 22-24 °C Raumtemperatur
+1. **Badezimmer vorheizen:** Mindestens 22-24 °C Raumtemperatur (oder einen [Heizstrahler am Wickeltisch](/produkte/heizstrahler/) einschalten)
 2. **Alles vorbereiten:** Handtuch, Kleidung, Nasentropfen griffbereit legen
 3. **Tür schließen:** So bleibt der wohltuende Dampf im Raum
 4. **Nach dem Bad:** Baby sofort in ein vorgewärmtes Handtuch wickeln und wie gewohnt [pflegen](/ratgeber/baby-pflege-nach-dem-baden/)
@@ -168,7 +168,7 @@ Damit das Bad bei Erkältung zum Wohlfühl-Erlebnis wird, hier ein paar bewährt
 
 ## Alternativen zum Vollbad bei Erkältung
 
-Wenn du dir unsicher bist oder dein Baby das Bad gerade ablehnt, gibt es sanfte Alternativen:
+Wenn du dir unsicher bist oder dein Baby das Bad gerade ablehnt, gibt es sanfte Alternativen. Für ein kurzes, warmes Bad eignet sich außerdem eine kompakte [Babybadewanne](/produkte/babywannen/): Sie braucht wenig Wasser, das schnell warm ist und die Temperatur gut hält (mehr dazu im [Babywannen-Vergleich](/produkte/babywannen/)).
 
 - **Dampfbad im Badezimmer:** Lass heißes Wasser in die Badewanne oder Dusche laufen und setze dich mit deinem Baby (angezogen!) in das dampfige Badezimmer. So profitiert dein Baby vom Dampf, ohne gebadet zu werden.
 - **Warmer Waschlappen:** Ein feuchtwarmer Waschlappen auf der Brust kann wohltuend wirken.
