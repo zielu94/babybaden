@@ -65,7 +65,7 @@ Wenn du mehr über den gesamten Badeablauf wissen möchtest, schau dir unsere au
 
 ### Methode 1: Das Badethermometer (unsere klare Empfehlung)
 
-Ein **Badethermometer** ist die sicherste und genaueste Methode, um die Wassertemperatur zu messen. Es gibt sie in vielen verschiedenen Ausführungen – als niedliche Badeente, als Fisch, als schlichtes Digitalthermometer oder sogar als smarte Variante mit App-Anbindung.
+Ein **Badethermometer** ist die sicherste und genaueste Methode, um die Wassertemperatur zu messen (unsere [Badethermometer im Vergleich](/produkte/badethermometer/) zeigen dir geeignete Modelle). Es gibt sie in vielen verschiedenen Ausführungen – als niedliche Badeente, als Fisch, als schlichtes Digitalthermometer oder sogar als smarte Variante mit App-Anbindung.
 
 **Worauf du beim Kauf achten solltest:**
 
