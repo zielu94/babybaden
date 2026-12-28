@@ -9,7 +9,7 @@ tags: ["Babywanne", "Vergleich", "Empfehlung"]
 image: "/images/blog/babywanne-test.jpg"
 imageAlt: "Baby sitzt glücklich in einer Babywanne"
 featured: true
-draft: false
+draft: true
 ---
 
 Die richtige Babywanne zu finden, kann ganz schön überfordernd sein – schließlich gibt es unzählige Modelle in verschiedenen Formen, Größen und Preisklassen. Klassisch oder faltbar? Mit Gestell oder ohne? Und was ist eigentlich ein Badeeimer? Keine Sorge: Wir haben die **beliebtesten Babybadewannen 2026** gründlich für dich verglichen und zeigen dir, worauf es wirklich ankommt.
