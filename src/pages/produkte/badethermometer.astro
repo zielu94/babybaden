@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import RatgeberLinks from '../../components/RatgeberLinks.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import ComparisonTable from '../../components/ComparisonTable.astro';
 import AmazonProductBox from '../../components/AmazonProductBox.astro';
@@ -493,6 +494,13 @@ const itemListJsonLd = {
         </a>
       </div>
     </section>
+    <RatgeberLinks links={[
+      { href: '/ratgeber/baby-baden-temperatur/', title: 'Die richtige Badetemperatur', text: 'Wie warm das Wasser sein sollte und wie du es prüfst.' },
+      { href: '/ratgeber/badethermometer-baby-test/', title: 'Badethermometer im Test', text: 'Digitale und analoge Thermometer im Vergleich.' },
+      { href: '/ratgeber/baby-baden-winter-tipps/', title: 'Baby baden im Winter', text: 'Worauf du bei Kälte besonders achten solltest.' },
+      { href: '/ratgeber/baby-erstes-bad-schritt-fuer-schritt/', title: 'Das erste Bad Schritt für Schritt', text: 'Entspannt ins erste Bad starten.' },
+    ]} />
+
     <!-- Bewertungs-Hinweis -->
     <p class="text-xs text-text-light italic mt-8 border-t border-primary/10 pt-4">
       Bewertungen basieren auf Amazon-Kundenrezensionen, Stand Februar 2026. Preise sind ca.-Angaben und können variieren.

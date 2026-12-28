@@ -1,0 +1,29 @@
+---
+interface LinkItem {
+  href: string;
+  title: string;
+  text: string;
+}
+interface Props {
+  links: LinkItem[];
+  heading?: string;
+}
+const { links, heading = 'Passende Ratgeber' } = Astro.props;
+---
+
+<section class="mb-8">
+  <h2 class="font-heading text-xl font-extrabold mb-4">{heading}</h2>
+  <div class="grid sm:grid-cols-2 gap-4">
+    {links.map(l => (
+      <a href={l.href} class="block bg-white rounded-xl p-4 border border-primary/10 hover:shadow-md transition-shadow">
+        <span class="inline-flex items-center gap-1.5 text-sm font-heading font-bold text-primary-dark">
+          {l.title}
+          <svg class="w-4 h-4 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </span>
+        <p class="text-xs text-text-light mt-1 leading-relaxed">{l.text}</p>
+      </a>
+    ))}
+  </div>
+</section>

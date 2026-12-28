@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import RatgeberLinks from '../../components/RatgeberLinks.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import ComparisonTable from '../../components/ComparisonTable.astro';
 import AmazonProductBox from '../../components/AmazonProductBox.astro';
@@ -577,6 +578,13 @@ const itemListJsonLd = {
         </a>
       </div>
     </section>
+
+    <RatgeberLinks links={[
+      { href: '/ratgeber/baby-badewanne-reinigen/', title: 'Babywanne richtig reinigen', text: 'So bleibt die Wanne hygienisch sauber.' },
+      { href: '/ratgeber/baby-baden-ohne-babybadewanne/', title: 'Baden ohne Babywanne', text: 'Geht es auch ohne? Alternativen für die ersten Wochen.' },
+      { href: '/ratgeber/ab-wann-baby-baden/', title: 'Ab wann Baby baden?', text: 'Der richtige Zeitpunkt fürs allererste Bad.' },
+      { href: '/ratgeber/baby-erstes-bad-schritt-fuer-schritt/', title: 'Das erste Bad Schritt für Schritt', text: 'So läuft das erste Bad ganz entspannt ab.' },
+    ]} />
 
     <!-- Bewertungs-Hinweis -->
     <p class="text-xs text-text-light italic mt-8 border-t border-primary/10 pt-4">

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import RatgeberLinks from '../../components/RatgeberLinks.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import AmazonProductBox from '../../components/AmazonProductBox.astro';
 import MamaTipp from '../../components/MamaTipp.astro';
@@ -540,6 +541,13 @@ const faqItems = [
         </a>
       </div>
     </section>
+    <RatgeberLinks links={[
+      { href: '/ratgeber/baby-badezubehoer-erstausstattung/', title: 'Erstausstattung fürs Baden', text: 'Was du wirklich brauchst – und was nicht.' },
+      { href: '/ratgeber/baby-haare-waschen-ohne-traenen/', title: 'Haare waschen ohne Tränen', text: 'So klappt die Haarwäsche ganz entspannt.' },
+      { href: '/ratgeber/neugeborenes-baden-nabelschnur/', title: 'Neugeborenes baden', text: 'Worauf du bei der Nabelschnur achten solltest.' },
+      { href: '/ratgeber/baby-richtig-baden-anleitung/', title: 'Baby richtig baden', text: 'Die komplette Anleitung von Anfang an.' },
+    ]} />
+
     <!-- Bewertungs-Hinweis -->
     <p class="text-xs text-text-light italic mt-8 border-t border-primary/10 pt-4">
       Bewertungen basieren auf Amazon-Kundenrezensionen, Stand März 2026. Preise sind ca.-Angaben und können variieren.

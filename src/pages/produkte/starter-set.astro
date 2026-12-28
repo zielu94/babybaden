@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import RatgeberLinks from '../../components/RatgeberLinks.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import AmazonProductBox from '../../components/AmazonProductBox.astro';
 import MamaTipp from '../../components/MamaTipp.astro';
@@ -314,5 +315,12 @@ const faqItems = [
       <h2 class="font-heading text-2xl font-extrabold mb-6">Häufige Fragen zur Erstausstattung</h2>
       <FAQ items={faqItems} />
     </section>
+
+    <RatgeberLinks links={[
+      { href: '/ratgeber/baby-badezubehoer-erstausstattung/', title: 'Erstausstattung fürs Baden', text: 'Die komplette Checkliste für Einsteiger.' },
+      { href: '/ratgeber/baby-erstes-bad-schritt-fuer-schritt/', title: 'Das erste Bad Schritt für Schritt', text: 'Entspannt ins allererste Bad starten.' },
+      { href: '/ratgeber/ab-wann-baby-baden/', title: 'Ab wann Baby baden?', text: 'Der richtige Zeitpunkt fürs erste Bad.' },
+      { href: '/ratgeber/wie-oft-baby-baden/', title: 'Wie oft baden?', text: 'Wie häufig Baden wirklich nötig ist.' },
+    ]} />
   </article>
 </BaseLayout>
