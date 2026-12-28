@@ -9,6 +9,7 @@ interface Props {
   modifiedDate?: string;
   canonicalUrl?: string;
   jsonLd?: Record<string, unknown>;
+  noindex?: boolean;
 }
 
 const {
@@ -21,6 +22,7 @@ const {
   modifiedDate,
   canonicalUrl,
   jsonLd,
+  noindex = false,
 } = Astro.props;
 
 const siteTitle = 'babybaden.de';
@@ -56,7 +58,7 @@ const modifiedMeta = modifiedDate ? `<meta property="article:modified_time" cont
 <link rel="canonical" href={canonical} />
 <link rel="alternate" hreflang="de" href={canonical} />
 <link rel="alternate" hreflang="x-default" href={canonical} />
-<meta name="robots" content="index, follow" />
+<meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="alternate" type="application/rss+xml" title="babybaden.de RSS Feed" href="/rss.xml" />

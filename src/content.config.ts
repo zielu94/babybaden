@@ -15,6 +15,7 @@ const blog = defineCollection({
     imageAlt: z.string().optional(),
     featured: z.boolean().default(false),
     draft: z.boolean().default(false),
+    canonicalUrl: z.string().url().optional(),
     affiliateDisclosure: z.boolean().default(false),
     // Vertrauenssignale (E-E-A-T)
     sources: z.array(z.object({

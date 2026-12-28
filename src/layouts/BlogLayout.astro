@@ -17,6 +17,7 @@ interface Props {
   description: string;
   image?: string;
   imageAlt?: string;
+  canonicalUrl?: string;
   pubDate: Date;
   updatedDate?: Date;
   category?: string;
@@ -32,6 +33,7 @@ interface Props {
 const {
   title,
   description,
+  canonicalUrl,
   image,
   imageAlt,
   pubDate,
@@ -104,6 +106,7 @@ if (medicalReviewer) {
 <BaseLayout
   title={title}
   description={description}
+  canonicalUrl={canonicalUrl}
   image={image}
   imageAlt={imageAlt}
   type="article"
