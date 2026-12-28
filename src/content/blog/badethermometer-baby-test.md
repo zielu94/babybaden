@@ -10,6 +10,7 @@ image: "/images/blog/badethermometer-test.jpg"
 imageAlt: "Baby wird liebevoll in warmem Wasser gebadet"
 featured: true
 draft: false
+canonicalUrl: "https://babybaden.de/produkte/badethermometer/"
 ---
 
 Die richtige Wassertemperatur ist beim Babybaden das A und O. Babyhaut ist um ein Vielfaches empfindlicher als unsere – schon wenige Grad zu viel oder zu wenig können den Unterschied zwischen einem glücklichen Plansch-Erlebnis und Tränen ausmachen. Ein gutes Badethermometer gehört deshalb zur absoluten Grundausstattung. Es ist **kein Luxus, sondern ein Muss** für jede junge Familie.

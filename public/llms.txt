@@ -1,0 +1,28 @@
+# babybaden.de
+
+> Unabhängiger deutschsprachiger Ratgeber rund ums Baby-Baden: Produktvergleiche, Schritt-für-Schritt-Anleitungen und praktische Tipps von Eltern für Eltern. babybaden.de ist Teilnehmer des Amazon-Partnerprogramms; mit Partnerlinks gekennzeichnete Empfehlungen können eine Provision einbringen.
+
+## Produkte
+- [Babywannen](https://babybaden.de/produkte/babywannen/): Faltbare, klassische und Wannen mit Gestell im Vergleich.
+- [Badethermometer](https://babybaden.de/produkte/badethermometer/): Digitale und analoge Thermometer für die richtige Wassertemperatur.
+- [Heizstrahler](https://babybaden.de/produkte/heizstrahler/): Wärmestrahler für den Wickeltisch.
+- [Badezubehör](https://babybaden.de/produkte/badezubehoer/): Handtücher, Waschlappen und Erstausstattung.
+- [Pflegeprodukte](https://babybaden.de/produkte/pflegeprodukte/): Öle, Cremes und Shampoos für zarte Babyhaut.
+- [Badespielzeug](https://babybaden.de/produkte/badespielzeug/): Wasserspielzeug für entspannten Badespaß.
+- [Starter-Set](https://babybaden.de/produkte/starter-set/): Komplette Erstausstattung fürs erste Bad.
+
+## Ratgeber
+- [Baby richtig baden – die komplette Anleitung](https://babybaden.de/ratgeber/baby-richtig-baden-anleitung/)
+- [Das erste Bad Schritt für Schritt](https://babybaden.de/ratgeber/baby-erstes-bad-schritt-fuer-schritt/)
+- [Ab wann Baby baden?](https://babybaden.de/ratgeber/ab-wann-baby-baden/)
+- [Die richtige Wassertemperatur](https://babybaden.de/ratgeber/baby-baden-temperatur/)
+- [Wie oft Baby baden?](https://babybaden.de/ratgeber/wie-oft-baby-baden/)
+- [Baby baden ohne Babybadewanne](https://babybaden.de/ratgeber/baby-baden-ohne-babybadewanne/)
+- [Pflege nach dem Baden (Eincremen)](https://babybaden.de/ratgeber/baby-pflege-nach-dem-baden/)
+- [Neugeborenes baden mit Nabelschnur](https://babybaden.de/ratgeber/neugeborenes-baden-nabelschnur/)
+- [Alle Ratgeber](https://babybaden.de/ratgeber/)
+
+## Hinweise
+- Sprache: Deutsch
+- Sitemap: https://babybaden.de/sitemap-index.xml
+- Die Inhalte ersetzen keine medizinische Beratung.
