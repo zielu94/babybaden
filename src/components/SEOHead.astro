@@ -90,27 +90,51 @@ const modifiedMeta = modifiedDate ? `<meta property="article:modified_time" cont
 <Fragment set:html={modifiedMeta} />
 
 <!-- Google Analytics (GA4) mit Consent Mode v2 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-QLGRN3TJ3N"></script>
 <script is:inline>
+  var GA_ID = 'G-QLGRN3TJ3N';
+  var KEY = 'bb-cookie-consent';
+  var MAX_AGE = 1000 * 60 * 60 * 24 * 365; // Entscheidung 12 Monate gueltig
+
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
 
-  // Standardmaessig ist alles verweigert: GA4 setzt KEINE Cookies,
-  // bis der Besucher aktiv zustimmt (DSGVO/TTDSG).
+  // Gespeicherte Entscheidung lesen: abgelaufene (> 12 Monate) und alte
+  // Werte ohne Zeitstempel werden als "keine Entscheidung" behandelt.
+  function readConsent() {
+    var raw;
+    try { raw = localStorage.getItem(KEY); } catch (e) { return null; }
+    if (!raw) return null;
+    if (raw === 'granted' || raw === 'denied') return null; // altes Format -> abgelaufen
+    var data;
+    try { data = JSON.parse(raw); } catch (e) { return null; }
+    if (!data || (data.value !== 'granted' && data.value !== 'denied') ||
+        typeof data.ts !== 'number') return null;
+    if (Date.now() - data.ts > MAX_AGE) return null; // abgelaufen
+    return data.value;
+  }
+
+  var stored = readConsent();
+
+  // Consent Default setzen, BEVOR das Google-Tag geladen wird.
+  // analytics_storage nur 'granted', wenn eine gueltige Zustimmung vorliegt.
   gtag('consent', 'default', {
     ad_storage: 'denied',
     ad_user_data: 'denied',
     ad_personalization: 'denied',
-    analytics_storage: 'denied',
+    analytics_storage: stored === 'granted' ? 'granted' : 'denied',
     wait_for_update: 500
   });
 
+  // Erst JETZT das Google-Tag nachladen (nach dem Consent Default).
+  var gaScript = document.createElement('script');
+  gaScript.async = true;
+  gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  document.head.appendChild(gaScript);
+
   gtag('js', new Date());
-  gtag('config', 'G-QLGRN3TJ3N');
+  gtag('config', GA_ID);
 
   (function () {
-    var KEY = 'bb-cookie-consent';
-
     function applyConsent(granted) {
       gtag('consent', 'update', {
         analytics_storage: granted ? 'granted' : 'denied'
@@ -118,18 +142,12 @@ const modifiedMeta = modifiedDate ? `<meta property="article:modified_time" cont
     }
 
     function save(value) {
-      try { localStorage.setItem(KEY, value); } catch (e) {}
+      try {
+        localStorage.setItem(KEY, JSON.stringify({ value: value, ts: Date.now() }));
+      } catch (e) {}
     }
 
-    function read() {
-      try { return localStorage.getItem(KEY); } catch (e) { return null; }
-    }
-
-    var saved = read();
-    if (saved === 'granted') { applyConsent(true); }
-    else if (saved === 'denied')  { applyConsent(false); }
-
-    // Banner anzeigen (bei fehlender Entscheidung automatisch,
+    // Banner anzeigen (bei fehlender/abgelaufener Entscheidung automatisch,
     // oder jederzeit erneut ueber "Cookie-Einstellungen").
     function showBanner() {
       if (document.getElementById('bb-consent')) return;
@@ -178,8 +196,8 @@ const modifiedMeta = modifiedDate ? `<meta property="article:modified_time" cont
       }
     };
 
-    // Beim ersten Besuch (noch keine Entscheidung) automatisch zeigen.
-    if (saved !== 'granted' && saved !== 'denied') {
+    // Beim ersten Besuch oder abgelaufener Entscheidung automatisch zeigen.
+    if (stored !== 'granted' && stored !== 'denied') {
       window.bbOpenCookieSettings();
     }
   })();
