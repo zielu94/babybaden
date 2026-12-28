@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import RatgeberLinks from '../../components/RatgeberLinks.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import AmazonProductBox from '../../components/AmazonProductBox.astro';
 import MamaTipp from '../../components/MamaTipp.astro';
@@ -491,6 +492,13 @@ const faqItems = [
         </a>
       </div>
     </section>
+    <RatgeberLinks links={[
+      { href: '/ratgeber/baby-hat-angst-vor-wasser/', title: 'Baby hat Angst vorm Wasser', text: 'Sanfte Wege, die Angst Schritt für Schritt zu nehmen.' },
+      { href: '/ratgeber/baby-mag-kein-wasser-tipps/', title: 'Baby mag kein Wasser', text: 'Tipps, wenn das Baden zum kleinen Kampf wird.' },
+      { href: '/ratgeber/baby-baden-mit-geschwistern/', title: 'Baden mit Geschwistern', text: 'Wie das gemeinsame Baden entspannt gelingt.' },
+      { href: '/ratgeber/baby-richtig-baden-anleitung/', title: 'Baby richtig baden', text: 'Die komplette Anleitung für entspannte Badezeit.' },
+    ]} />
+
     <!-- Bewertungs-Hinweis -->
     <p class="text-xs text-text-light italic mt-8 border-t border-primary/10 pt-4">
       Bewertungen basieren auf Amazon-Kundenrezensionen, Stand März 2026. Preise sind ca.-Angaben und können variieren.
