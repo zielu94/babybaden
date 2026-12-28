@@ -1,0 +1,34 @@
+{
+  "redirects": [
+    {
+      "source": "/produkte/wickeltisch-heizstrahler/",
+      "destination": "/produkte/heizstrahler/",
+      "statusCode": 308
+    },
+    {
+      "source": "/produkte/wickeltisch-heizstrahler",
+      "destination": "/produkte/heizstrahler/",
+      "statusCode": 308
+    },
+    {
+      "source": "/ratgeber/baby-badezusatz/",
+      "destination": "/ratgeber/baby-badezusatz-ab-wann/",
+      "statusCode": 308
+    },
+    {
+      "source": "/ratgeber/baby-badezusatz",
+      "destination": "/ratgeber/baby-badezusatz-ab-wann/",
+      "statusCode": 308
+    },
+    {
+      "source": "/ratgeber/babywanne-test-vergleich/",
+      "destination": "/produkte/babywannen/",
+      "statusCode": 308
+    },
+    {
+      "source": "/ratgeber/babywanne-test-vergleich",
+      "destination": "/produkte/babywannen/",
+      "statusCode": 308
+    }
+  ]
+}
