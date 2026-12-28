@@ -89,13 +89,100 @@ const modifiedMeta = modifiedDate ? `<meta property="article:modified_time" cont
 <Fragment set:html={publishedMeta} />
 <Fragment set:html={modifiedMeta} />
 
-<!-- Google Analytics (GA4) -->
+<!-- Google Analytics (GA4) mit Consent Mode v2 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QLGRN3TJ3N"></script>
 <script is:inline>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+
+  // Standardmaessig ist alles verweigert: GA4 setzt KEINE Cookies,
+  // bis der Besucher aktiv zustimmt (DSGVO/TTDSG).
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    wait_for_update: 500
+  });
+
   gtag('js', new Date());
   gtag('config', 'G-QLGRN3TJ3N');
+
+  (function () {
+    var KEY = 'bb-cookie-consent';
+
+    function applyConsent(granted) {
+      gtag('consent', 'update', {
+        analytics_storage: granted ? 'granted' : 'denied'
+      });
+    }
+
+    function save(value) {
+      try { localStorage.setItem(KEY, value); } catch (e) {}
+    }
+
+    function read() {
+      try { return localStorage.getItem(KEY); } catch (e) { return null; }
+    }
+
+    var saved = read();
+    if (saved === 'granted') { applyConsent(true); }
+    else if (saved === 'denied')  { applyConsent(false); }
+
+    // Banner anzeigen (bei fehlender Entscheidung automatisch,
+    // oder jederzeit erneut ueber "Cookie-Einstellungen").
+    function showBanner() {
+      if (document.getElementById('bb-consent')) return;
+      if (!document.getElementById('bb-consent-style')) {
+      var style = document.createElement('style');
+      style.id = 'bb-consent-style';
+      style.textContent =
+        '#bb-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#FFF8F0;color:#333;border:1px solid #e5dccd;border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.15);padding:18px 20px;font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.5;}' +
+        '#bb-consent p{margin:0 0 14px;}' +
+        '#bb-consent a{color:#2b6ea8;text-decoration:underline;}' +
+        '#bb-consent .bb-btns{display:flex;gap:10px;flex-wrap:wrap;}' +
+        '#bb-consent button{flex:1;min-width:120px;cursor:pointer;border:0;border-radius:10px;padding:10px 14px;font-weight:700;font-family:inherit;font-size:14px;}' +
+        '#bb-consent .bb-accept{background:#A7C7E7;color:#1c3a52;}' +
+        '#bb-consent .bb-decline{background:#fff;color:#555;border:1px solid #d9d0c2;}';
+      document.head.appendChild(style);
+      }
+
+      var box = document.createElement('div');
+      box.id = 'bb-consent';
+      box.setAttribute('role', 'dialog');
+      box.setAttribute('aria-label', 'Cookie-Einwilligung');
+      box.innerHTML =
+        '<p>Wir nutzen Google Analytics, um die Nutzung unserer Seite zu verstehen. ' +
+        'Statistik-Cookies werden nur mit deiner Einwilligung gesetzt. ' +
+        'Mehr dazu in der <a href="/datenschutz/">Datenschutzerkl&auml;rung</a>.</p>' +
+        '<div class="bb-btns">' +
+        '<button type="button" class="bb-accept">Akzeptieren</button>' +
+        '<button type="button" class="bb-decline">Ablehnen</button>' +
+        '</div>';
+      document.body.appendChild(box);
+
+      box.querySelector('.bb-accept').addEventListener('click', function () {
+        applyConsent(true); save('granted'); box.remove();
+      });
+      box.querySelector('.bb-decline').addEventListener('click', function () {
+        applyConsent(false); save('denied'); box.remove();
+      });
+    }
+
+    // Jederzeit erneut aufrufbar, z.B. ueber den Footer-Link.
+    window.bbOpenCookieSettings = function () {
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', showBanner);
+      } else {
+        showBanner();
+      }
+    };
+
+    // Beim ersten Besuch (noch keine Entscheidung) automatisch zeigen.
+    if (saved !== 'granted' && saved !== 'denied') {
+      window.bbOpenCookieSettings();
+    }
+  })();
 </script>
 
 <!-- JSON-LD -->
