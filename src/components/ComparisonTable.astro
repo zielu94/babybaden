@@ -52,6 +52,8 @@ function getAmazonLink(product: Product) {
               href={getAmazonLink(p)}
               target="_blank"
               rel="nofollow noopener sponsored"
+              data-ga-pos="vergleichstabelle"
+              data-ga-name={p.name}
               class="inline-flex items-center gap-1.5 px-4 py-2 bg-[#FF9900] hover:bg-[#E8860D] text-white text-xs font-heading font-bold rounded-full transition-colors shadow-sm"
             >
               <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
@@ -85,6 +87,8 @@ function getAmazonLink(product: Product) {
           href={getAmazonLink(p)}
           target="_blank"
           rel="nofollow noopener sponsored"
+              data-ga-pos="vergleichstabelle"
+              data-ga-name={p.name}
           class="inline-flex items-center gap-1.5 px-4 py-2 bg-[#FF9900] hover:bg-[#E8860D] text-white text-xs font-heading font-bold rounded-full transition-colors shadow-sm"
         >
           <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">

@@ -31,12 +31,14 @@ const props = Astro.props;
         <span class="text-amber-800 font-heading font-semibold">
           <span class="hidden sm:inline">Amazon Baby-Wunschliste:</span>
           <span class="sm:hidden">Baby-Wunschliste:</span>
-          <span class="font-normal"> 15% Rabatt auf Babyprodukte</span>
+          <span class="font-normal"> 15% Rabatt auf berechtigte Babyprodukte</span>
         </span>
         <a
           href="https://www.amazon.de/baby-reg?tag=jalapeno123-21"
           target="_blank"
           rel="noopener sponsored"
+          data-ga-pos="registry"
+          data-ga-name="Baby-Wunschliste"
           class="inline-flex items-center gap-1 px-3 py-1 bg-amber-400 hover:bg-amber-500 text-amber-900 font-heading font-bold rounded-full text-xs transition-colors whitespace-nowrap"
         >
           Kostenlos erstellen
@@ -67,5 +69,74 @@ const props = Astro.props;
       <slot />
     </main>
     <Footer />
+
+    <!-- GA4: Amazon-Affiliate-Klicks als Ereignis "amazon_click" messen.
+         Zentrale Klick-Delegation deckt Links in Komponenten UND Markdown ab.
+         gtag respektiert den Consent Mode: ohne Einwilligung wird nichts gesendet. -->
+    <script is:inline>
+      (function () {
+        function nearestHeading(a) {
+          var node = a;
+          while (node && node !== document.body) {
+            var p = node.previousElementSibling;
+            while (p) {
+              if (/^H[1-6]$/.test(p.tagName)) return (p.textContent || '').trim();
+              if (p.querySelector) {
+                var inner = p.querySelector('h1,h2,h3,h4,h5,h6');
+                if (inner) return (inner.textContent || '').trim();
+              }
+              p = p.previousElementSibling;
+            }
+            node = node.parentElement;
+          }
+          return '';
+        }
+
+        function track(a) {
+          if (!a || !a.hostname || !/(^|\.)amazon\./i.test(a.hostname)) return;
+          if (typeof window.gtag !== 'function') return;
+
+          var href = a.href;
+          var m = href.match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})/i);
+          var asin = m ? m[1] : '';
+
+          var pos = 'inline';
+          var holder = a.closest('[data-ga-pos]');
+          if (holder) pos = holder.getAttribute('data-ga-pos');
+          else if (a.closest('table')) pos = 'vergleichstabelle';
+
+          var name = a.getAttribute('data-ga-name') || '';
+          if (!name) {
+            var nameHolder = a.closest('[data-ga-name]');
+            if (nameHolder) name = nameHolder.getAttribute('data-ga-name') || '';
+          }
+          var linkText = (a.textContent || '').replace(/\s+/g, ' ').trim();
+          if (!name) {
+            if (linkText && !/amazon|ansehen|kaufen|zum angebot|jetzt|preis/i.test(linkText)) {
+              name = linkText;
+            } else {
+              name = nearestHeading(a) || linkText || 'unbekannt';
+            }
+          }
+
+          window.gtag('event', 'amazon_click', {
+            product_name: name.slice(0, 100),
+            asin: asin,
+            link_url: href,
+            page_path: location.pathname,
+            link_position: pos
+          });
+        }
+
+        function handler(e) {
+          if (e.type === 'auxclick' && e.button !== 1) return;
+          var t = e.target;
+          var a = t && t.closest ? t.closest('a') : null;
+          if (a) track(a);
+        }
+        document.addEventListener('click', handler, true);
+        document.addEventListener('auxclick', handler, true);
+      })();
+    </script>
   </body>
 </html>
