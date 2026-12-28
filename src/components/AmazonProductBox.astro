@@ -39,7 +39,7 @@ const amazonLink = affiliateLink || `https://www.amazon.de/s?k=${encodeURICompon
     <!-- Product Image -->
     <div class="flex-shrink-0 w-full sm:w-36 h-36 bg-primary/5 rounded-xl flex items-center justify-center overflow-hidden">
       {image ? (
-        <img src={image} alt={name} class={`w-full h-full ${imageFit === 'contain' ? 'object-contain' : 'object-cover'}`} style={imagePosition ? `object-position: ${imagePosition}` : undefined} loading="lazy" />
+        <img src={image} alt={name} class={`w-full h-full ${imageFit === 'contain' ? 'object-contain' : 'object-cover'}`} style={imagePosition ? `object-position: ${imagePosition}` : undefined} loading="lazy" decoding="async" width="144" height="144" />
       ) : (
         <svg class="w-12 h-12 text-primary/30" fill="currentColor" viewBox="0 0 20 20">
           <path fill-rule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clip-rule="evenodd"/>

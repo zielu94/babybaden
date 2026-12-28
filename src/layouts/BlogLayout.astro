@@ -172,7 +172,7 @@ if (medicalReviewer) {
           {/* Hero Image */}
           {image && (
             <div class="mt-8 rounded-2xl overflow-hidden shadow-lg">
-              <img src={image} alt={imageAlt || title} class="w-full h-auto object-cover max-h-[400px]" loading="eager" width="896" height="400" />
+              <img src={image} alt={imageAlt || title} class="w-full h-auto object-cover max-h-[400px]" loading="eager" decoding="async" width="896" height="400" />
             </div>
           )}
         </header>
